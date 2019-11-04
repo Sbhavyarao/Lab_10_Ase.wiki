@@ -104,8 +104,9 @@ Deploy an application to Heroku.
     ![](https://github.com/Sbhavyarao/Lab_10_Ase/blob/master/screenshots/13.PNG)
 
 
-# Conclusion:
+# Conclusion: 
 * Learned how to deploy an application to Heroku.
+  https://bhavya-ase-lab10.herokuapp.com 
 
 
 
